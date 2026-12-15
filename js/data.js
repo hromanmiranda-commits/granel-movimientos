@@ -1,25 +1,25 @@
-// Granel Movimientos Data Source (Auto-updated: 2026-12-11 13:12:36)
+// Granel Movimientos Data Source (Auto-updated: 2026-12-15 12:28:18)
 window.GRANEL_DATA = {
     kpis: {
-        comprasLitros: 1001725.0,
+        comprasLitros: 1024088.0,
         ventasLitros: 14636.5,
-        stockSaldoLitros: 936867.5,
+        stockSaldoLitros: 959230.5,
         extraccionesLitros: 50221.0,
-        montoCompras: 379293550.0,
+        montoCompras: 390561099.0,
         montoVentas: 11684200.0,
-        guiasEnap: 90,
+        guiasEnap: 92,
         ventasOps: 35,
         extraccionesOps: 7,
         comisionesPagadas: 0.0,
         comisionesPendientes: 0.0,
         totalComisiones: 0.0,
-        costoPromedioLitro: 378.64,
+        costoPromedioLitro: 381.37,
         precioPromedioVentaLitro: 798.29,
-        margenPromedioLitro: 419.65,
-        porcentajeMargenBruto: 52.6,
-        totalToneladasEnap: 517.38,
+        margenPromedioLitro: 416.92,
+        porcentajeMargenBruto: 52.2,
+        totalToneladasEnap: 528.93,
         camionVJYL61Ops: 74,
-        camionVJYL42Ops: 58
+        camionVJYL42Ops: 60
     },
     transacciones: [
     {
@@ -2001,6 +2001,36 @@ window.GRANEL_DATA = {
         "observacion": "Guía N° 2394598",
         "detalles": "",
         "toneladas": 5.77
+    },
+    {
+        "fecha": "2026-12-11",
+        "cliente": "ENAP carga",
+        "camion": "VJYL42",
+        "vendedor": "ENAP carga",
+        "direccion": "N/A",
+        "precio": 0.0,
+        "litros": 11133.0,
+        "total": 5609386.0,
+        "medioPago": "ENAP carga",
+        "comision": 0.0,
+        "observacion": "Guía N° 2394730",
+        "detalles": "",
+        "toneladas": 5.75
+    },
+    {
+        "fecha": "2026-12-12",
+        "cliente": "ENAP carga",
+        "camion": "VJYL42",
+        "vendedor": "ENAP carga",
+        "direccion": "N/A",
+        "precio": 0.0,
+        "litros": 11230.0,
+        "total": 5658163.0,
+        "medioPago": "ENAP carga",
+        "comision": 0.0,
+        "observacion": "Guía N° 2395012",
+        "detalles": "",
+        "toneladas": 5.8
     }
 ]
 };
