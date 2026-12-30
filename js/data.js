@@ -1,4 +1,4 @@
-// Granel Movimientos Data Source (Auto-updated: 2026-12-30 13:27:10)
+// Granel Movimientos Data Source (Auto-updated: 2026-12-30 13:27:13)
 window.GRANEL_DATA = {
     kpis: {
         comprasLitros: 1111892.0,
